@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AC and DC Electrical Picnic 2027</title>
+<meta name="claude:search" content="An animated, long-scrolling family picnic invitation for company employees. It shows the date, venue, countdown and day's schedule, and has an RSVP form that prepares a WhatsApp reply.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#12372a;--leaf:#2f6b4f;--cream:#fff8ea;--gold:#d9a441;--coral:#ef6f5e;--sky:#bfe6f5;--ink:#22302a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;line-height:1.6}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.15}
+section{position:relative;padding:72px 20px;text-align:center}
+.wrap{max-width:760px;margin:auto}
+.script{font-family:'Great Vibes',cursive;color:var(--coral);font-size:2.1rem}
+h2{font-size:clamp(1.9rem,7vw,2.8rem);color:var(--forest);margin-bottom:28px}
+.btn{display:inline-block;border:0;cursor:pointer;text-decoration:none;font:600 1rem Poppins,system-ui,sans-serif;padding:14px 28px;border-radius:50px;background:linear-gradient(135deg,#f3c969,var(--gold));color:var(--forest);box-shadow:0 8px 22px #0003;transition:transform .2s;margin:6px}
+.btn:hover{transform:translateY(-4px) scale(1.04)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;overflow:hidden;background:linear-gradient(#8fd3ee,var(--sky) 45%,#fdf1cf);padding:110px 20px 170px}
+.bunting{position:absolute;top:0;left:0;right:0;display:flex;justify-content:center}
+.bunting i{flex:none;width:34px;height:42px;clip-path:polygon(0 0,100% 0,50% 100%);background:var(--coral);transform-origin:top;animation:swing 2.4s ease-in-out infinite alternate}
+.bunting i:nth-child(3n+2){background:var(--gold);animation-delay:.4s}.bunting i:nth-child(3n){background:var(--leaf);animation-delay:.8s}
+@keyframes swing{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.sun{position:absolute;top:70px;right:8%;width:80px;height:80px;border-radius:50%;background:#ffd45c;animation:glow 3s ease-in-out infinite alternate}
+@keyframes glow{from{box-shadow:0 0 0 12px #ffd45c55}to{box-shadow:0 0 0 30px #ffd45c22}}
+.cloud{position:absolute;width:110px;height:32px;background:#fff;border-radius:40px;opacity:.85;animation:drift 32s linear infinite}
+.cloud::before{content:"";position:absolute;width:56px;height:56px;border-radius:50%;background:#fff;top:-26px;left:24px}
+@keyframes drift{from{transform:translateX(-160px)}to{transform:translateX(110vw)}}
+.float{position:absolute;font-size:2rem;bottom:-60px;animation:rise linear infinite;pointer-events:none}
+@keyframes rise{to{transform:translateY(-115vh) rotate(25deg)}}
+.hero p,.hero h1,.hero .date{z-index:1}
+.company{font-weight:600;letter-spacing:3px;font-size:.85rem;color:var(--forest);background:#ffffffbb;padding:8px 18px;border-radius:30px;position:relative}
+.hero h1{font-size:clamp(2.8rem,13vw,5.6rem);color:var(--forest);position:relative;text-shadow:0 4px 0 #fff}
+.hero h1 span{display:inline-block;animation:bounce 2.2s ease-in-out infinite}
+.hero h1 span:nth-child(2){animation-delay:.3s;color:var(--coral)}
+@keyframes bounce{50%{transform:translateY(-10px)}}
+.hero p{position:relative}
+.date{margin:18px 0;font:700 1.25rem 'Playfair Display',Georgia,serif;background:var(--forest);color:var(--cream);padding:12px 24px;border-radius:14px;border:2px solid var(--gold);position:relative}
+.ground{position:absolute;bottom:-2px;left:0;width:100%;height:140px}
+.picnic{position:absolute;bottom:34px;font-size:2.6rem;letter-spacing:14px;white-space:nowrap;animation:bounce 3s ease-in-out infinite}
+.logo{position:absolute;z-index:5;object-fit:contain;background:#fff;border-radius:14px;padding:6px;box-shadow:0 4px 14px #0003}
+.logo.top-left{top:54px;left:14px}.logo.top-right{top:54px;right:14px}.logo.bottom-left{bottom:14px;left:14px}.logo.bottom-right{bottom:14px;right:14px}
+</style>
+<header class="hero" id="hero">
+  <div class="bunting" id="bunting"></div>
+  <div class="sun"></div>
+  <div class="cloud" style="top:130px"></div><div class="cloud" style="top:230px;animation-delay:-17s;scale:.7"></div>
+  <p class="company">AC AND DC ELECTRICAL PVT LTD</p>
+  <p class="script">You're warmly invited to our</p>
+  <h1><span>Family</span> <span>Picnic</span></h1>
+  <p>A day of food, fun and togetherness</p>
+  <div class="date">Monday, 25 January 2027</div>
+  <p><a class="btn" href="#rsvp">RSVP Now 🎉</a></p>
+  <div class="picnic">🧺🌳🏸🍉</div>
+  <svg class="ground" viewBox="0 0 400 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 Q100 10 200 55 T400 40 V140 H0Z" fill="#6fae6a"/><path d="M0 105 Q120 70 240 105 T400 90 V140 H0Z" fill="#fff8ea"/></svg>
+</header>
+
+<style>
+.reveal{opacity:0;transform:translateY(40px);transition:.8s}.reveal.in{opacity:1;transform:none}
+.card{background:#fff;border:1px solid #d9a44166;border-radius:24px;padding:30px 22px;box-shadow:0 14px 40px #12372a18}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:28px}
+.count div{background:var(--forest);color:var(--cream);border-radius:16px;padding:14px 4px;font-size:.75rem}
+.count b{display:block;font:900 1.8rem 'Playfair Display',Georgia,serif;color:#f3c969}
+</style>
+<section>
+  <div class="wrap reveal">
+    <p class="script">Dear Team &amp; Families,</p>
+    <h2>Come, Celebrate With Us!</h2>
+    <p class="card">We are delighted to invite all our employees, <b>along with their families</b>, to our company picnic. Let's step away from work and spend a joyful day making memories together.</p>
+    <div class="count" id="count"><div><b>-</b>Days</div><div><b>-</b>Hours</div><div><b>-</b>Mins</div><div><b>-</b>Secs</div></div>
+  </div>
+</section>
+
+<style>
+.schedule{background:var(--forest);color:var(--cream)}
+.schedule h2{color:#f3c969}
+.line{position:relative;text-align:left;padding-left:58px}
+.line::before{content:"";position:absolute;left:21px;top:0;bottom:0;border-left:3px dashed var(--gold)}
+.item{position:relative;background:#ffffff12;border:1px solid #ffffff25;border-radius:22px;padding:22px;margin-bottom:24px}
+.item .icon{position:absolute;left:-58px;top:18px;width:46px;height:46px;border-radius:50%;background:var(--cream);display:grid;place-items:center;font-size:1.5rem;animation:bounce 2.5s ease-in-out infinite}
+.item time{font-weight:600;color:#f3c969;letter-spacing:1px}
+</style>
+<section class="schedule">
+  <div class="wrap">
+    <h2>The Day's Plan</h2>
+    <div class="line">
+      <div class="item reveal"><span class="icon">🥐</span><time>10:00 AM onwards</time><h3>Breakfast</h3><p>Start the morning with a hearty breakfast and warm hellos.</p></div>
+      <div class="item reveal"><span class="icon">🎯</span><time>11:00 AM onwards</time><h3>Games &amp; Fun Activities</h3><p>Laughter and friendly competition for kids and grown-ups alike.</p></div>
+      <div class="item reveal"><span class="icon">🍛</span><time>1:00 PM onwards</time><h3>Lunch</h3><p>Relax and enjoy a delicious meal together.</p></div>
+      <div class="item reveal"><span class="icon">🎤</span><time>3:00 PM onwards</time><h3>Cultural Program</h3><p>Music, performances and moments to remember.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.venue{background:repeating-linear-gradient(0deg,#ef6f5e1c 0 28px,transparent 28px 56px),repeating-linear-gradient(90deg,#ef6f5e1c 0 28px,transparent 28px 56px),var(--cream)}
+.pin{font-size:3.6rem;display:inline-block;animation:bounce 1.6s ease-in-out infinite}
+</style>
+<section class="venue">
+  <div class="wrap card reveal">
+    <div class="pin">📍</div>
+    <h2>The Venue</h2>
+    <p id="venueName">Tap below for directions</p>
+    <p>
+      <a class="btn" href="https://maps.app.goo.gl/vcJ8pox7HHThg3qG6?g_st=ac" target="_blank" rel="noopener">Open in Google Maps 🗺️</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=AC%20and%20DC%20Family%20Picnic&dates=20270125T043000Z/20270125T123000Z&location=https%3A%2F%2Fmaps.app.goo.gl%2FvcJ8pox7HHThg3qG6">Add to Calendar 📅</a>
+    </p>
+  </div>
+</section>
+
+<style>
+.rsvp{background:linear-gradient(160deg,#fde2d8,#fdf1cf)}
+form{text-align:left}
+label{display:block;font-weight:600;font-size:.9rem;margin:14px 0 6px}
+input,select,textarea{width:100%;font:1rem Poppins,system-ui,sans-serif;padding:13px;border:1.5px solid #d9a44188;border-radius:12px;background:var(--cream);color:var(--ink)}
+.center{text-align:center;margin-top:18px}
+#done{display:none;margin-top:18px;text-align:center}
+#msg{background:var(--cream);border-radius:12px;padding:14px;white-space:pre-wrap;text-align:left}
+</style>
+<section class="rsvp" id="rsvp">
+  <div class="wrap">
+    <p class="script">Will you join us?</p>
+    <h2>RSVP</h2>
+    <div class="card reveal">
+      <form id="form">
+        <label for="name">Your name</label><input id="name" required>
+        <label for="dept">Department</label><input id="dept">
+        <label for="attend">Will you attend?</label><select id="attend"><option>Yes, I'll be there! 🎉</option><option>Sorry, I can't make it</option></select>
+        <label for="guests">Family members coming with you</label><input id="guests" type="number" min="0" max="15" value="0">
+        <label for="note">Message (optional)</label><textarea id="note" rows="3"></textarea>
+        <p class="center"><button class="btn">Confirm RSVP ✅</button></p>
+      </form>
+      <div id="done">
+        <p><b id="status">Almost done! Send your reply to the organiser:</b></p>
+        <p id="msg"></p>
+        <a class="btn" id="wa" target="_blank" rel="noopener">Send on WhatsApp 💬</a>
+        <button class="btn" type="button" id="copy">Copy reply</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--forest);color:var(--cream);text-align:center;padding:48px 20px}
+.confetti{position:fixed;top:-12px;width:9px;height:14px;z-index:20;pointer-events:none;animation:fall 2.8s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+#tool{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;max-width:420px;margin:auto;background:#fff;color:var(--ink);border:2px solid var(--gold);border-radius:18px;padding:16px;text-align:left}
+</style>
+<footer>
+  <p class="script">See you there!</p>
+  <h3 id="secret">AC AND DC ELECTRICAL PVT LTD</h3>
+  <p>One team · One family</p>
+</footer>
+<div id="tool">
+  <b>Logo setup</b>
+  <label for="file">Choose logo</label><input type="file" id="file" accept="image/*">
+  <label for="pos">Corner</label><select id="pos"><option>top-left</option><option>top-right</option><option>bottom-left</option><option>bottom-right</option></select>
+  <p class="center"><button class="btn" type="button" id="save">Download final file</button><button class="btn" type="button" id="close">Close</button></p>
+</div>
+
+<script>
+const SOURCE = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+
+/*CONFIG-START*/
+const CONFIG = {
+  "logo": "logo.jpeg",
+  "logoPosition": "top-left",
+  "logoSize": 72,
+  "whatsapp": "919038328581",
+  "venueName": "Shantiniketan, Netaji Block, Peyara Bagan, Chowhati, Rajpur, West Bengal 700149"
+};
+/*CONFIG-END*/
+/* logo: image file name (e.g. "logo.png", kept in the same folder) or a data: URI
+   logoPosition: top-left | top-right | bottom-left | bottom-right
+   whatsapp: organiser number with country code, e.g. "919800000000"
+   venueName: name of the picnic spot */
+
+const $ = id => document.getElementById(id);
+
+function showLogo(){
+  let img = $('logo');
+  if(!CONFIG.logo) return;
+  if(!img){ img = document.createElement('img'); img.id='logo'; img.alt='Company logo'; $('hero').appendChild(img); }
+  img.src = CONFIG.logo;
+  img.className = 'logo ' + CONFIG.logoPosition;
+  img.style.width = img.style.height = CONFIG.logoSize + 'px';
+}
+showLogo();
+if(CONFIG.venueName) $('venueName').textContent = CONFIG.venueName;
+
+$('bunting').innerHTML = '<i></i>'.repeat(Math.ceil(innerWidth/34)+1);
+['🎈','🎈','🪁','🦋','🎈','🌸'].forEach((e,i)=>{
+  const s=document.createElement('span'); s.className='float'; s.textContent=e;
+  s.style.left=(6+i*16)+'%'; s.style.animationDuration=(10+i%3*3)+'s'; s.style.animationDelay=-(i*2.3)+'s';
+  $('hero').appendChild(s);
+});
+
+const io = new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+
+function tick(){
+  let s = Math.max(0, Math.floor((new Date('2027-01-25T10:00:00+05:30') - Date.now())/1000));
+  const v=[Math.floor(s/86400), Math.floor(s/3600)%24, Math.floor(s/60)%60, s%60];
+  $('count').querySelectorAll('b').forEach((b,i)=>b.textContent=v[i]);
+}
+tick(); setInterval(tick,1000);
+
+function confetti(){
+  for(let i=0;i<80;i++){
+    const c=document.createElement('i'); c.className='confetti';
+    c.style.left=Math.random()*100+'vw'; c.style.animationDelay=Math.random()+'s';
+    c.style.background=['#ef6f5e','#d9a441','#2f6b4f','#5bbbe0'][i%4];
+    document.body.appendChild(c); setTimeout(()=>c.remove(),4200);
+  }
+}
+
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const yes = $('attend').selectedIndex===0;
+  const text = `Picnic RSVP (25.01.2027)\nName: ${$('name').value}\nDepartment: ${$('dept').value||'-'}\nAttending: ${yes?'Yes':'No'}\nFamily members: ${yes?$('guests').value:0}\nMessage: ${$('note').value||'-'}`;
+  $('msg').textContent = text;
+  $('wa').href = 'https://wa.me/' + CONFIG.whatsapp.replace(/\D/g,'') + '?text=' + encodeURIComponent(text);
+  $('done').style.display='block';
+  if(yes) confetti();
+});
+$('copy').onclick = ()=>navigator.clipboard.writeText($('msg').textContent).then(()=>$('copy').textContent='Copied ✓').catch(()=>$('copy').textContent='Select the text above to copy');
+
+/* Logo tool: tap the company name at the bottom 5 times, or add #setup to the address */
+let taps=0;
+const openTool=()=>$('tool').style.display='block';
+$('secret').onclick=()=>{ if(++taps>=5) openTool(); };
+if(location.hash==='#setup') openTool();
+$('close').onclick=()=>{$('tool').style.display='none';taps=0};
+$('file').onchange=e=>{
+  const f=e.target.files[0]; if(!f) return;
+  const r=new FileReader(); r.onload=()=>{CONFIG.logo=r.result;showLogo()}; r.readAsDataURL(f);
+};
+$('pos').onchange=()=>{CONFIG.logoPosition=$('pos').value;showLogo()};
+$('save').onclick=()=>{
+  const block='/*CONFIG-START*/\nconst CONFIG = '+JSON.stringify(CONFIG,null,2)+';\n/*CONFIG-END*/';
+  const out=SOURCE.replace(/\/\*CONFIG-START\*\/[\s\S]*?\/\*CONFIG-END\*\//,()=>block);
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([out],{type:'text/html'}));
+  a.download='picnic-invitation.html'; a.click();
+};
+playMusic();
+</script>
+<audio id="bgm" src="music.mp3" loop></audio>
+<button id="mbtn" type="button" style="position:fixed;right:16px;bottom:16px;z-index:25;width:54px;height:54px;border-radius:50%;border:0;background:#d9a441;font-size:1.5rem;box-shadow:0 6px 16px #0004;cursor:pointer">🎵</button>
+<script>
+const bgm = document.getElementById('bgm');
+const mbtn = document.getElementById('mbtn');
+function playMusic(){
+  bgm.play().then(()=>mbtn.textContent='🔊').catch(()=>{});
+}
+mbtn.onclick = e => {
+  e.stopPropagation();
+  if(bgm.paused) playMusic();
+  else { bgm.pause(); mbtn.textContent='🎵'; }
+};
+document.addEventListener('click', playMusic, {once:true});
+</script>
+</body>
+</html>
